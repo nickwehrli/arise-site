@@ -12,12 +12,56 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><a class="brand" href="./"><img src="assets/arise-wordmark-primary.svg" alt="Arise" width="140"></a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
-<main class="home">
-<p class="tagline">Faith. Restore. Rise.</p>
-<h1>[HEADLINE]</h1>
-<p>[BODY]</p>
+<header class="hero">
+  <nav class="hero-nav" aria-label="Main">
+    <a href="./"><img src="assets/arise-wordmark-reverse.svg" alt="Arise" width="130"></a>
+    <span><a class="link" href="privacy.html">Privacy</a><a class="link" href="terms.html">Terms</a></span>
+  </nav>
+  <div class="hero-body">
+    <p class="eyebrow">Faith. Restore. Rise.</p>
+    <h1>[HEADLINE]</h1>
+    <p class="sub">[SUBHEAD]</p>
+    <div class="cta-row"><a class="btn btn-light" href="#closing">[BUTTON]</a><a class="btn btn-ghost" href="#how">[BUTTON 2]</a></div>
+  </div>
+  <div class="phone"><img src="assets/screens/1-home.jpg" alt="The Arise home screen showing today's reading and a day streak" width="600" height="1304"></div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <div class="section-head rise"><p class="eyebrow">[LABEL]</p><h2>[SECTION_HEADLINE 1]</h2><p>[SECTION_BODY 1]</p></div>
+    <figure class="verse rise"><svg class="sun" viewBox="0 0 44 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 25a12 12 0 0 1 24 0" fill="currentColor" stroke="none"/><path d="M22 2v6M6 9l4 4M38 9l-4 4M1 24h5M38 24h5"/></svg>
+      <blockquote>Arise, shine, for your light has come, and the glory of the LORD rises upon you.</blockquote>
+      <cite>Isaiah 60:1 · Berean Standard Bible</cite>
+    </figure>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head rise"><p class="eyebrow">[LABEL]</p><h2>[SECTION_HEADLINE 2]</h2></div>
+    <div class="cards">
+      <article class="card rise"><h3>[FEATURE 1]</h3><p>[FEATURE_BODY 1]</p><div class="shot"><img src="assets/screens/1-home.jpg" alt="Arise home screen" loading="lazy"></div></article>
+      <article class="card rise"><h3>[FEATURE 2]</h3><p>[FEATURE_BODY 2]</p><div class="shot"><img src="assets/screens/2-reading.jpg" alt="A Bible chapter open in Arise" loading="lazy"></div></article>
+      <article class="card rise"><h3>[FEATURE 3]</h3><p>[FEATURE_BODY 3]</p><img class="icon" src="assets/arise-192.png" alt="" loading="lazy"></article>
+    </div>
+  </div>
+</section>
 </main>
-<footer><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></footer>
+
+<section class="closing rise" id="closing">
+  <h2>[CLOSING_HEADLINE]</h2>
+  <p>[CLOSING_BODY]</p>
+  <a class="btn btn-light" href="#">[BUTTON]</a>
+</section>
+<footer><span class="tag">Faith. Restore. Rise.</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></footer>
+<script>
+(function(){
+  var els=document.querySelectorAll('.rise');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>
