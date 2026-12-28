@@ -79,3 +79,31 @@ footer .tag{margin-right:auto;letter-spacing:.1em}
   @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 }
 @media (max-width:600px){section{padding:72px 0}.hero{margin:8px;border-radius:26px}.closing{margin:0 8px 8px;border-radius:26px}}
+
+/* Added with the full copy */
+.hero p.sub strong{color:var(--arise-surface);font-weight:600}
+span.btn{cursor:default}
+.wrap.narrow{max-width:760px}
+section.tint{background:var(--arise-blush)}
+.step{font-family:var(--arise-heading);font-size:1.1rem;color:var(--arise-sage);margin:0 0 6px}
+.pills{list-style:none;padding:0;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:760px}
+.pills li{background:var(--arise-surface);border:1px solid var(--arise-border);border-radius:var(--arise-radius-pill);padding:12px 22px;font-weight:500;color:var(--arise-text)}
+.or{text-align:center;max-width:520px;margin:28px auto 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.feature{background:var(--arise-surface);border:1px solid var(--arise-border);border-radius:var(--arise-radius-card);padding:28px;box-shadow:var(--arise-card-shadow)}
+.feature h3{font-size:1.35rem;line-height:1.3}
+.feature p{margin:10px 0 0}
+.founder{max-width:680px;margin:0 auto;text-align:center}
+.founder blockquote{margin:0;font-family:var(--arise-heading);font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.5;color:var(--arise-text)}
+.founder figcaption{margin-top:18px;color:var(--arise-muted)}
+.faq details{border-bottom:1px solid var(--arise-border);padding:6px 0}
+.faq summary{cursor:pointer;list-style:none;font-weight:600;color:var(--arise-text);padding:16px 32px 16px 0;position:relative;min-height:var(--arise-touch-target)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:1.4rem;font-weight:400;color:var(--arise-sage)}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:2px solid var(--arise-sage);outline-offset:3px;border-radius:6px}
+.faq details p{margin:0 0 16px}
+.closing a{color:var(--arise-surface)}
+main.doc ul{color:var(--arise-muted);padding-left:22px;margin:0 0 16px}
+main.doc li{margin-bottom:6px}
+main.doc .updated{font-size:.9rem}
