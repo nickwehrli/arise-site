@@ -1,0 +1,32 @@
+/* Arise brand system v1.0 - load Playfair Display and Inter in the project. */
+:root {
+  --arise-linen: #FAF6EE;
+  --arise-sage: #5C8A68;
+  --arise-gold: #E6A73C;
+  --arise-ink: #1F2A22;
+  --arise-blush: #F2E6DA;
+  --arise-forest: #38513D;
+  --arise-surface: #FFFDF8;
+  --arise-muted: #536255;
+  --arise-border: #DED8CB;
+  --arise-danger: #9A3939;
+  --arise-background: var(--arise-linen);
+  --arise-text: var(--arise-ink);
+  --arise-primary: var(--arise-forest);
+  --arise-on-primary: var(--arise-surface);
+  --arise-heading: "Playfair Display", Georgia, serif;
+  --arise-body: "Inter", system-ui, -apple-system, sans-serif;
+  --arise-gutter: 24px;
+  --arise-section-gap: 32px;
+  --arise-radius-control: 16px;
+  --arise-radius-card: 24px;
+  --arise-radius-pill: 999px;
+  --arise-touch-target: 44px;
+  --arise-card-shadow: 0 6px 24px rgba(31, 42, 34, .06);
+  --arise-glass: rgba(250,246,238,.76);
+  --arise-glass-edge: rgba(255,255,255,.55);
+  --arise-glass-blur: 18px;
+}
+@media (prefers-reduced-transparency: reduce) {
+  :root { --arise-glass: var(--arise-linen); --arise-glass-blur: 0px; }
+}
