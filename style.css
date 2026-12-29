@@ -140,14 +140,15 @@ body.home .pills li{background:rgba(255,253,248,.75)}
 .split .phone{margin:0 auto;width:min(250px,64vw);animation:none;box-shadow:0 24px 50px rgba(31,42,34,.18)}
 .section-head.left{text-align:center;margin-bottom:24px}
 body.home .grid{grid-template-columns:1fr;gap:16px}
-body.home .closing{margin:24px 14px 14px;border-radius:30px;padding:56px 22px 110px;position:relative;overflow:hidden;color:var(--arise-text);
-  background:radial-gradient(90% 60% at 50% 0%,rgba(230,167,60,.22),rgba(230,167,60,0) 70%),rgba(255,253,248,.7);border:1px solid rgba(255,255,255,.9)}
-body.home .closing .mark{width:72px;color:var(--arise-gold);margin:0 auto 14px;display:block}
-body.home .closing h2{color:var(--arise-text)}
-body.home .closing p{color:var(--arise-muted)}
-body.home .closing a{color:var(--arise-forest)}
-body.home .closing::before,body.home .closing::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-70px;height:150px;border-radius:50%;background:rgba(92,138,104,.16);pointer-events:none}
-body.home .closing::after{left:25%;right:-35%;bottom:-90px;background:rgba(92,138,104,.20)}
+body.home .closing{margin:24px 14px 14px;border-radius:30px;padding:64px 22px 68px;position:relative;overflow:hidden;color:var(--arise-surface);
+  background:radial-gradient(60% 70% at 92% 8%,rgba(230,167,60,.26),rgba(230,167,60,0) 70%),radial-gradient(55% 60% at 6% 100%,rgba(92,138,104,.38),rgba(92,138,104,0) 70%),#1F2A22;box-shadow:0 24px 60px rgba(31,42,34,.22)}
+body.home .closing .appicon{width:84px;height:84px;border-radius:20px;margin:0 auto 22px;display:block;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+body.home .closing .eyebrow{color:var(--arise-gold);margin:0 auto 12px}
+body.home .closing h2{color:#FFFDF8}
+body.home .closing h2 em{color:var(--arise-gold);white-space:nowrap}
+body.home .closing p{color:rgba(255,253,248,.82)}
+body.home .closing a{color:#FFFDF8}
+body.home .closing .btn-light{background:#FFFDF8;color:#1F2A22}
 body.home footer{flex-wrap:wrap}
 body.home footer .tag{flex-basis:100%;margin:0 0 4px}
 @media (min-width:760px){
@@ -164,6 +165,6 @@ body.home footer .tag{flex-basis:100%;margin:0 0 4px}
   .split{grid-template-columns:300px 1fr;align-items:center;gap:64px}
   .split .phone{width:280px}
   .section-head.left{text-align:left;margin-left:0}
-  body.home .closing{margin:40px 24px 24px;padding:88px 24px 150px}
+  body.home .closing{margin:40px 24px 24px;padding:96px 24px 100px}
   body.home footer .tag{flex-basis:auto;margin:0 auto 0 0}
 }
